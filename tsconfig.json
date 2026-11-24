@@ -1,0 +1,6 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": { "strict": true, "noUncheckedIndexedAccess": true, "resolveJsonModule": true },
+  "include": ["src", "index.js"],
+  "exclude": ["node_modules"]
+}

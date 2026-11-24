@@ -1,0 +1,12 @@
+{
+  "ground": "#ffffff",
+  "card": "#ffffff",
+  "line": "#0a0a0a",
+  "text": "#0a0a0a",
+  "muted": "#566156",
+  "accent": "#16821a",
+  "fill": "#4edf49",
+  "onAccent": "#0a0a0a",
+  "dim": "#e4fbe2",
+  "warn": "#c2410c"
+}
