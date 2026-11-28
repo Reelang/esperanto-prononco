@@ -1,5 +1,10 @@
 # Esperanto Prononco Pronunciation Trainer
 
+<p>
+  <a href="https://apps.apple.com/app/id6836628261"><img src="docs/badges/app-store.png" height="48" alt="Download on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.reelang.prononco"><img src="docs/badges/google-play.png" height="48" alt="Get it on Google Play"></a>
+</p>
+
 An Esperanto pronunciation and shadowing trainer for iOS and Android. You hear
 a person say a word, say it back, and the app plays the two one after the
 other so you can hear the difference yourself. It has no account and no

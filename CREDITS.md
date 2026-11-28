@@ -278,6 +278,9 @@ not part of this repository, and the app names its speaker where it plays it.
   ([photo 8360500](https://www.pexels.com/photo/8360500/)), used under the
   [Pexels licence](https://www.pexels.com/license/); that photo is not covered
   by this repository's MIT licence.
+- The store badges in `docs/badges/` are Apple's and Google's. App Store is
+  a trademark of Apple Inc.; Google Play and the Google Play logo are
+  trademarks of Google LLC. They are not covered by the MIT licence.
 - The app icon and splash (`assets/`) are drawn by `scripts/icon.mjs` and
   are MIT-licensed with the code.
 - The videos behind "In a real video" (`src/pack/clips.json`) are not in this
